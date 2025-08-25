@@ -1,0 +1,19 @@
+name: MaceSpins
+version: '1.0-SNAPSHOT'
+main: ClientGong.com.maceSpins.MaceSpins
+api-version: '1.21'
+softdepend:
+  - Citizens
+commands:
+  crate:
+    description: Create 10 Mace PvP worlds (macepvp1..macepvp10)
+    usage: /crate
+    permission: macespins.admin
+  botp:
+    description: Spawn the world selector NPC (player model)
+    usage: /botp
+    permission: macespins.admin
+permissions:
+  macespins.admin:
+    description: Allows use of admin commands for MaceSpins
+    default: op

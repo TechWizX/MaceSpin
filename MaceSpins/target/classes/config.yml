@@ -1,0 +1,9 @@
+npc:
+  # Title shown above the NPC
+  title: "Mace Spin"
+
+  # If true, NPC copies the executing player's current in-game skin (recommended)
+  usePlayerProfileSkin: true
+
+  # Optional: name to fetch from Mojang if usePlayerProfileSkin is false
+  skinName: "HazelBlade_"
